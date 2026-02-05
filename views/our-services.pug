@@ -1,0 +1,23 @@
+doctype html
+html(lang='en')
+  head
+    meta(charset='UTF-8')
+    meta(name='viewport', content='width=device-width, initial-scale=1.0')
+    title Our Services | Checkpoint App
+    link(rel='stylesheet', href='/css/style.css')
+  body
+    include header.pug
+    main.container
+      h1 Our Services
+      p.lead We offer a range of services to help you succeed online.
+      div.services-grid
+        section.card
+          h2 Web Development
+          p Custom websites and web applications built with modern technologies.
+        section.card
+          h2 API Design
+          p RESTful and reliable APIs for your backend and integrations.
+        section.card
+          h2 Consulting
+          p Technical advice and architecture guidance for your projects.
+    include footer.pug

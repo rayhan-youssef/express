@@ -1,0 +1,15 @@
+{
+  "name": "express-checkpoint-app",
+  "version": "1.0.0",
+  "description": "Three-page web app with working hours (Mon–Fri 9–17)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["express", "middleware", "javascript"],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "pug": "^3.0.3"
+  }
+}

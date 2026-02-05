@@ -1,0 +1,25 @@
+doctype html
+html(lang='en')
+  head
+    meta(charset='UTF-8')
+    meta(name='viewport', content='width=device-width, initial-scale=1.0')
+    title Contact Us | Checkpoint App
+    link(rel='stylesheet', href='/css/style.css')
+  body
+    include header.pug
+    main.container
+      h1 Contact Us
+      p.lead Get in touch during working hours (Monday–Friday, 9:00–17:00).
+      section.card.contact-card
+        h2 Reach Out
+        ul.contact-list
+          li
+            strong Email:
+            |  hello@checkpoint-app.example
+          li
+            strong Phone:
+            |  +1 (555) 123-4567
+          li
+            strong Address:
+            |  123 Main Street, City, Country
+    include footer.pug
